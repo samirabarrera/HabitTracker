@@ -1,0 +1,16 @@
+.habit-list-container {
+  margin-top: 20px;
+  max-width: 600px; 
+  margin-right: auto;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 40px;
+  background-color: #f8f9fa;
+  border: 2px dashed #dee2e6;
+  border-radius: 8px;
+  color: #6c757d;
+  font-size: 1.1rem;
+  margin-top: 20px;
+}

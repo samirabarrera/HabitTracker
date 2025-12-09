@@ -1,0 +1,62 @@
+/* Estilo base de la tarjeta */
+.habit-card {
+  border: 1px solid #ccc;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+/* Requisito 3.c: Estilo diferente si está completado */
+.habit-card.completed {
+  background-color: #e6fffa; /* Verde muy suave */
+  border-color: #b2f5ea;
+  opacity: 0.8;
+}
+
+.habit-title {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+/* Tachar el título si está completo */
+.habit-card.completed .habit-title {
+  text-decoration: line-through;
+  color: #718096;
+}
+
+.habit-info {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.habit-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+/* Botones */
+.btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+}
+
+.btn-toggle {
+  background-color: #5cb85c; /* Verde para completar */
+}
+
+/* Cambia color del botón si ya está completado */
+.habit-card.completed .btn-toggle {
+  background-color: #f0ad4e; /* Naranja para deshacer */
+}
+
+.btn-delete {
+  background-color: #d9534f; /* Rojo para borrar */
+}
